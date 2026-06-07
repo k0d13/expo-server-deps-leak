@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "account_id": "00000000000000000000000000000000",
+  "name": "expo-server-deps-leak",
+  "main": "dist/worker/worker.js",
+  "compatibility_date": "2026-05-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "no_bundle": true,
+  "upload_source_maps": true,
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "dist/static",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "expo-server-deps-leak",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "drizzle",
+    },
+  ],
+  "dev": {
+    "port": 8081,
+  },
+}

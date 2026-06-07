@@ -1,0 +1,12 @@
+.expo/
+.ignore/
+.understand-anything/
+.wrangler/
+android/
+dist/
+drizzle/*_*.sql
+node_modules/
+src/generated/
+.env*local
+workers-env.d.ts
+stats.html
